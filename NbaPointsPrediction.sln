@@ -1,0 +1,50 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{6CBFE6ED-FC17-4059-BF96-4ECA85FAC79E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NbaPointsPrediction.Core", "src\NbaPointsPrediction.Core\NbaPointsPrediction.Core.csproj", "{9D9EAC1E-957D-42EB-8773-CBA17C3987CF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NbaPointsPrediction.Cli", "src\NbaPointsPrediction.Cli\NbaPointsPrediction.Cli.csproj", "{B8344625-A1FA-4676-B098-06343AE1B158}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{77DCFFAA-165B-4595-9CEB-1FF5BCAD9275}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NbaPointsPrediction.Tests", "tests\NbaPointsPrediction.Tests\NbaPointsPrediction.Tests.csproj", "{A8A76919-0BB5-42F1-AF35-4D8E69A9F669}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NbaPointsPrediction.Ingestion", "src\NbaPointsPrediction.Ingestion\NbaPointsPrediction.Ingestion.csproj", "{B282EDDE-BAA4-4BB1-B302-457D43B26432}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9D9EAC1E-957D-42EB-8773-CBA17C3987CF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9D9EAC1E-957D-42EB-8773-CBA17C3987CF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9D9EAC1E-957D-42EB-8773-CBA17C3987CF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9D9EAC1E-957D-42EB-8773-CBA17C3987CF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B8344625-A1FA-4676-B098-06343AE1B158}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B8344625-A1FA-4676-B098-06343AE1B158}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B8344625-A1FA-4676-B098-06343AE1B158}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B8344625-A1FA-4676-B098-06343AE1B158}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A8A76919-0BB5-42F1-AF35-4D8E69A9F669}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A8A76919-0BB5-42F1-AF35-4D8E69A9F669}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A8A76919-0BB5-42F1-AF35-4D8E69A9F669}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A8A76919-0BB5-42F1-AF35-4D8E69A9F669}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B282EDDE-BAA4-4BB1-B302-457D43B26432}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B282EDDE-BAA4-4BB1-B302-457D43B26432}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B282EDDE-BAA4-4BB1-B302-457D43B26432}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B282EDDE-BAA4-4BB1-B302-457D43B26432}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{9D9EAC1E-957D-42EB-8773-CBA17C3987CF} = {6CBFE6ED-FC17-4059-BF96-4ECA85FAC79E}
+		{B8344625-A1FA-4676-B098-06343AE1B158} = {6CBFE6ED-FC17-4059-BF96-4ECA85FAC79E}
+		{A8A76919-0BB5-42F1-AF35-4D8E69A9F669} = {77DCFFAA-165B-4595-9CEB-1FF5BCAD9275}
+		{B282EDDE-BAA4-4BB1-B302-457D43B26432} = {6CBFE6ED-FC17-4059-BF96-4ECA85FAC79E}
+	EndGlobalSection
+EndGlobal

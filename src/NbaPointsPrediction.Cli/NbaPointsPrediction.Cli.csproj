@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>nba-points</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\NbaPointsPrediction.Core\NbaPointsPrediction.Core.csproj" />
+    <ProjectReference Include="..\NbaPointsPrediction.Ingestion\NbaPointsPrediction.Ingestion.csproj" />
+  </ItemGroup>
+
+</Project>
